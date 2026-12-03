@@ -1,0 +1,6 @@
+.DS_Store
+*.log
+.claude-plugin/types/
+# Colour helper from the mod kit, unused by Ember
+hooks/make-colors.js
+hooks/make-colors.d.ts

@@ -1,0 +1,5 @@
+{
+  "name": "ember-local",
+  "owner": { "name": "Eliot" },
+  "plugins": [{ "name": "ember", "source": "./" }]
+}

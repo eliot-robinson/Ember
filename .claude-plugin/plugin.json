@@ -1,0 +1,1 @@
+{"name": "ember", "version": "0.1.0", "description": "A terminal-style theme for the Claude desktop app, with a tiny pixel helper who reacts to what Claude is doing", "types": "./types/index.d.ts"}
