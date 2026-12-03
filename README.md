@@ -91,3 +91,7 @@ Ember is a [Claude Code](https://claude.com/claude-code) plugin made of one hook
 - `tests/ember.test.tsx`: tests for the working line, `/ember` and the tool-row icons (`claude plugin test .`).
 
 The images in this README were drawn from Ember's own art and colours to show the look; your app will look slightly different around them.
+
+## Licence
+
+[MIT](LICENSE): use it, change it, share it.
